@@ -1,0 +1,16 @@
+# Sales Data Visualization Dashboard – Insights
+
+## 1. Sales by Category
+The Electronics category generated higher sales than Furniture. This indicates that Electronics was the better-performing category in the sample dataset.
+
+## 2. Monthly Sales Trend
+Sales fluctuated across the six months. May recorded strong sales, while March had comparatively lower sales.
+
+## 3. Quantity vs Sales
+The scatter plot shows that higher quantities do not always result in higher sales. Product prices also influence revenue.
+
+## 4. Regional Sales Distribution
+The pie chart compares the contribution of each region to total sales. It helps identify regions with higher and lower sales contributions.
+
+## Conclusion
+The dashboard provides a visual overview of sales performance by category, month, quantity and region. These insights can help understand sales patterns and support business decisions.

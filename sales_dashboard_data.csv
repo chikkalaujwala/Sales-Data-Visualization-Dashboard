@@ -1,0 +1,13 @@
+Date,Product,Category,Region,Quantity,Sales,Profit
+2026-01-05,Laptop,Electronics,South,2,100000,12000
+2026-01-12,Chair,Furniture,North,5,15000,3000
+2026-02-08,Mobile,Electronics,East,3,60000,7500
+2026-02-15,Table,Furniture,West,2,14000,2800
+2026-03-04,Headphones,Electronics,South,8,12000,2400
+2026-03-19,Sofa,Furniture,North,1,25000,5000
+2026-04-06,Laptop,Electronics,East,1,50000,6000
+2026-04-21,Desk,Furniture,West,4,20000,4000
+2026-05-09,Mobile,Electronics,South,4,80000,10000
+2026-05-18,Chair,Furniture,East,6,18000,3600
+2026-06-11,Monitor,Electronics,North,3,36000,4500
+2026-06-25,Sofa,Furniture,West,2,50000,10000
